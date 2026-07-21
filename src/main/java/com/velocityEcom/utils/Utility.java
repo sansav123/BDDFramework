@@ -22,7 +22,7 @@ public class Utility {
 
     public static void scrollingToElement(WebElement element){
         Actions actions=new Actions(DriverFactory.getDriver());
-        actions.scrollToElement(element);
+        actions.scrollToElement(element).perform();
         System.out.println("Scrolling To Element");
     }
 }
